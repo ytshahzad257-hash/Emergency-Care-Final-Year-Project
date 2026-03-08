@@ -1,0 +1,175 @@
+.request-banner-image-div {
+	width: 100%;
+	height: 400px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	/* background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8)),
+		url("../../../image/1 Hero Section.png"); */
+	background-size: cover;
+	background-position: center;
+}
+
+.reuqest-banner-content {
+	color: white;
+	max-width: 900px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 20px 20px;
+}
+.reuqest-banner-content > h2 {
+	font-size: 3rem;
+}
+.reuqest-banner-content > p {
+	color: #bfbebe;
+}
+.why-cards {
+	display: flex;
+	gap: 20px;
+	align-items: center;
+}
+.why-main {
+	width: 100%;
+	display: flex;
+	gap: 25px;
+	padding: 100px 100px;
+}
+.why-content,
+.why-image {
+	width: calc(50% - 25px);
+}
+.why-content {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+.why-inside-cards {
+	width: calc(100% - 100px);
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+}
+.why-content > h2 {
+	font-size: 2rem;
+}
+.why-cards > .icon-ddssdf {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100px;
+	height: 100px;
+	border-radius: 16px;
+	background-color: crimson;
+}
+
+.why-image > img {
+	padding: 0px 0px;
+	width: 100%;
+	height: 500px;
+	object-fit: cover;
+
+	object-fit: cover;
+}
+
+/* PatientTable.css */
+.table-container {
+	overflow-x: auto;
+	padding: 16px;
+}
+
+.patient-table {
+	width: 100%;
+	border-collapse: collapse;
+	border: none;
+	background-color: #f9f9f9;
+}
+
+.patient-table th,
+.patient-table td {
+	font-family: "Poppins", sans-serif;
+	border: none;
+	padding: 15px 5px;
+	text-align: center;
+}
+
+.patient-table thead {
+	font-family: "Poppins", sans-serif;
+	background-color: red;
+	color: white;
+}
+.alld-driver-image {
+	width: 100px !important;
+	height: 100px !important;
+
+	background-color: red;
+}
+.alld-driver-image > img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.coordinates{
+	width: 200px ;
+	background-color: red;
+}
+
+.assign-btn {
+	font-family: "Poppins", sans-serif;
+	background-color: red;
+	color: white;
+	padding: 10px 20px;
+	border-radius: 4px;
+	border: none;
+	cursor: pointer;
+	transition: background 0.3s;
+}
+.patient-table > thead > tr > th {
+	font-size: 18px;
+	padding: 25px;
+}
+
+.assign-btn:hover {
+	background-color: red;
+}
+
+@media screen and (max-width: 1024px) {
+	.why-main {
+		padding: 100px 20px;
+	}
+}
+
+@media screen and (max-width: 700px) {
+	.patient-table {
+		width: 237%;
+		border-collapse: collapse;
+		border: none;
+	}
+	.why-main {
+		padding: 100px 20px;
+		flex-wrap: wrap;
+	}
+	.why-content,
+	.why-image {
+		width: 100%;
+	}
+	.why-cards > .icon-ddssdf {
+		width: 80px;
+		height: 80px;
+	}
+	.why-inside-cards > h2 {
+		font-size: 16px;
+	}
+	.why-inside-cards > p {
+		font-size: 14px;
+	}
+	.reuqest-banner-content > h2 {
+		font-size: 1.5rem;
+	}
+	.reuqest-banner-content > p {
+		color: #bfbebe;
+		font-size: 14px;
+	}
+}

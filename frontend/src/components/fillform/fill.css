@@ -1,0 +1,122 @@
+.leaflet-touch .leaflet-control-attribution {
+	display: none;
+}
+
+/* Ensure map controls are clickable */
+.leaflet-control {
+	z-index: 10 !important;
+}
+
+.form-container {
+	padding-block: 50px;
+	max-width: 700px;
+	width: 100%;
+	max-width: 700px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	height: auto;
+	border: rgb(70, 68, 68) 3px solid;
+	border-radius: 40px;
+	margin-block: 20px;
+	padding: 40px;
+	margin-top: 80px;
+	scroll-behavior: smooth;
+}
+
+.form-main {
+	width: 100%;
+	min-height: 100vh;
+	padding-top: 90px;
+	padding-bottom: 40px;
+	/* background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+		url("../../../src/image/1 Hero Section.png"); */
+	display: flex;
+	justify-content: center;
+	background: linear-gradient(to top , rgb(198, 202, 199), rgb(255, 255, 255));
+	scroll-behavior: smooth;
+}
+.form-groups {
+	font-family: "Poppins", sans-serif;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+.form-groups > label {
+	color:black;
+}
+.form-groups > input {
+	font-family: "Poppins", sans-serif;
+	height: 55px;
+	border-radius: 15px;
+	padding: 0px 15px;
+	border: black 1px solid;
+	font-size: 16px;
+	outline: none;
+}
+
+.selectiamgehere {
+	width: 100%;
+	height: 150px;
+	background-color: rgb(238, 238, 225);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: 3.37px dashed #fe4a2b;
+}
+.submit-button-from {
+	width: 100%;
+	height: 55px;
+	border-radius: 15px;
+	padding: 0px 15px;
+	border: none;
+	font-size: 16px;
+	outline: none;
+	background: linear-gradient(to right, #ff0000, rgb(230, 136, 13));
+	color: white;
+	font-family: "Poppins", sans-serif;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.submit-button-from:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 6px 12px rgba(255, 0, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.form-container {
+		width: 100%;
+		max-width: 100%;
+		padding: 20px;
+		border-radius: 20px;
+		margin-top: 70px;
+	}
+
+	.form-main {
+		padding-top: 80px;
+		padding-bottom: 20px;
+	}
+}
+
+@media (max-width: 480px) {
+	.form-container {
+		width: 100%;
+		max-width: 100%;
+		padding: 15px;
+		border-radius: 15px;
+		margin-top: 60px;
+	}
+
+	.form-main {
+		padding-top: 70px;
+		padding-bottom: 15px;
+	}
+}
+
+.file-name{
+	font-family: "Poppins", sans-serif;
+	color:black;
+	font-size: 16px;
+}

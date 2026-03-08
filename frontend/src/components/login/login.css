@@ -1,0 +1,183 @@
+
+.container-wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	height: 99vh;
+	margin-top: 90px;
+}
+
+.header-box {
+	padding: 50px 100px;
+	display: flex;
+	flex-direction: column;
+	gap: 50px;
+	width: 100%;
+	height: 100%;
+}
+.header-box > img {
+	width: 100%;
+	height: auto;
+}
+
+.text-section > h2 {
+	margin-bottom: 10px;
+}
+.text-section > h2 > span {
+	color: #d72315;
+}
+
+.text-section > p {
+	color: var(--Dark-Grey, #b5b5b5);
+}
+
+.form-containersdf {
+	background: var(--Light-Grey, #fbfbfb);
+	padding: 50px 20px;
+	width: 100%;
+	height: auto;
+}
+.form-content {
+	padding-top: 50px;
+	max-width: 500px;
+	margin: auto;
+}
+
+.input-group {
+	display: flex;
+	flex-direction: column;
+}
+.top-text {
+	padding-bottom: 60px;
+	text-align: end;
+}
+.form-content > h2 {
+	color: var(--Black, #1c274c);
+	font-family: Poppins;
+	font-size: 32px;
+	font-style: normal;
+	font-weight: 600;
+	line-height: normal;
+}
+
+.form-content > p {
+	color: var(--Dark-Grey, #b5b5b5);
+	font-family: Poppins;
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	margin-bottom: 30px;
+}
+
+.input-group > input {
+	padding: 25px 20px;
+	font-size: 16px;
+	font-family: "Poppins", sans-serif;
+	margin-bottom: 20px;
+	border-radius: 50px;
+	border: none;
+	background-color: white;
+	box-shadow: 5px 5px 10px #d9d9d9, -5px -5px 10px #ffffff;
+	outline: none;
+}
+.rememberme {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 30px;
+}
+/* Hide the default checkbox */
+.rememberme input[type="checkbox"] {
+	display: none;
+}
+
+/* Create a custom checkbox */
+.rememberme .checkmark {
+	display: inline-block;
+	width: 30px;
+	height: 30px;
+	background-color: #fff;
+	border: 2px solid #ccc;
+	border-radius: 4px;
+	cursor: pointer;
+	position: relative;
+	margin-right: 10px;
+}
+
+/* Change background color when checkbox is checked */
+.rememberme input[type="checkbox"]:checked + .checkmark {
+	background-color: #d72315; /* Red background */
+	border-color: #d72315; /* Optional: Change border color */
+}
+
+/* Optional: Add a checkmark inside the custom checkbox */
+.rememberme .checkmark::after {
+	content: "";
+	position: absolute;
+	display: none;
+	left: 10px;
+	top: 4px;
+	width: 5px;
+	height: 15px;
+	border: solid white;
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+}
+
+/* Show the checkmark when checkbox is checked */
+.rememberme input[type="checkbox"]:checked + .checkmark::after {
+	display: block;
+}
+
+.form-content > button {
+	cursor: pointer;
+	width: 100%;
+	padding: 25px 20px;
+}
+.login-btn {
+	background-color: #d72315;
+	color: white;
+	border-radius: 50px;
+	border: 1px solid #d72315;
+	font-size: 16px;
+}
+.divor {
+	margin-block: 10px;
+	text-align: center;
+	font-family: "Poppins", sans-serif;
+}
+
+.google-btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	background-color: inherit;
+	font-size: 16px;
+	border: 3px solid #d72315;
+	border-radius: 50px;
+}
+.top-text > p > a {
+	text-decoration: none;
+	color: #d72315;
+	padding-right: 20px;
+}
+
+@media (max-width: 1024px) {
+	.header-box {
+		width: 50%;
+		padding: 100px 20px;
+		display: flex;
+		flex-direction: column;
+		gap: 50px;
+		width: 100%;
+		height: 100%;
+	}
+}
+
+@media (max-width: 768px) {
+	.container-wrapper {
+		display: grid;
+		grid-template-columns: 1fr;
+		height: 99vh;
+	}
+}
